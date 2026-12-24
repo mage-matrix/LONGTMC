@@ -6,6 +6,8 @@ Potato plus quality of life: HUD and inventory mods, animated menus and small vi
 
 **Good for:** Most players.
 
+**Download:** [LTMC-v1.1-Potato-Plus.zip](https://github.com/mage-matrix/LONGTMC/releases/download/v1.1/LTMC-v1.1-Potato-Plus.zip), then in Prism choose **Add Instance → Import**.
+
 **Adds to Potato:** AppleSkin, Architectury API, Better Advancements, Better Statistics Screen, BetterF3, Boat Item View, Centered Crosshair, Chat Animation \[Smooth Chat\], Client Sort, Continuity, Controlling, Cut Through, Glowing Torchflower, Immersive Hotbar, Immersive UI, Leave My Bars Alone, Map Distance Fix, Mouse Tweaks, No Chat Reports, No Telemetry, OptiGUI, Pick Up Notifier, Scribble, Searchables, ShatterLib \| OctoLib, Simple Voice Chat Group Player Names, Smooth Gui, Smooth Scrolling, Status Effect Bars, TCDCommons API, Tightfire, YetAnotherConfigLib (YACL), Zoomify (Zoom)
 
 ## Mods

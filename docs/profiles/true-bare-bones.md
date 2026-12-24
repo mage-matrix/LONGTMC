@@ -6,6 +6,8 @@ Only what's needed to join. Nothing else.
 
 **Good for:** The weakest PCs, troubleshooting, or anyone who wants to add their own mods.
 
+**Download:** [LTMC-v1.1-True-Bare-Bones.zip](https://github.com/mage-matrix/LONGTMC/releases/download/v1.1/LTMC-v1.1-True-Bare-Bones.zip), then in Prism choose **Add Instance → Import**.
+
 ## Mods
 
 | Mod | Version | What it does |

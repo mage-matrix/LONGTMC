@@ -6,6 +6,8 @@ True Bare Bones plus performance mods, Simple Voice Chat, Mod Menu and the serve
 
 **Good for:** Low-end PCs that still want voice chat and smooth FPS.
 
+**Download:** [LTMC-v1.1-Potato.zip](https://github.com/mage-matrix/LONGTMC/releases/download/v1.1/LTMC-v1.1-Potato.zip), then in Prism choose **Add Instance → Import**.
+
 **Adds to True Bare Bones:** BadOptimizations, Better Block Entities, Bookshelf Inspector, Cloth Config API, Convenient Effects, Easy Shulker Boxes, Entity Culling, FerriteCore, ImmediatelyFast, Krypton, Lithium, Mod Menu, ModernFix-mVUS, More Culling, Reese's Sodium Options, Simple Voice Chat, Sodium, Sodium Extra, Tax Free Levels, Text Placeholder API
 
 ## Mods

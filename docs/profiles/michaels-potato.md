@@ -6,6 +6,8 @@ The full LONGTMC experience: Punchy! animations, Fresh Animations, 3D models, sh
 
 **Good for:** Strong PCs.
 
+**Download:** [LTMC-v1.1-Michaels-Potato.zip](https://github.com/mage-matrix/LONGTMC/releases/download/v1.1/LTMC-v1.1-Michaels-Potato.zip), then in Prism choose **Add Instance → Import**.
+
 **Adds to Potato Plus:** Animatica Refabricated, Cool Rain, Elytra Contrails Mod, Elytra Trims, Freecam, Iris Shaders, Jacaranda - Enchantment Visuals, LambDynamicLights - Dynamic Lights, LibJF, Litematica, MRU, MaLiLib, Make Bubbles Pop, Packed Packs, Particle Effects, Particle Rain, Picture Mode, Punchy!, Punchy! Moves, Respackopts, Sounds, Visuality, Voxy Server Side, \[EMF\] Entity Model Features, \[ETF\] Entity Texture Features, voxy
 
 > [!IMPORTANT]
