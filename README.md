@@ -1,246 +1,27 @@
-[1.21.11 Update Changelog - PID00.md](https://github.com/user-attachments/files/29036290/1.21.11.Update.Changelog.-.PID00.md)
+# LONGTMC
 
-# LONGTMC Lithium Mining Reborn Update (Version 1)
-![[LONGTMC 1.21.11.png]]
+Mike's Long Term Minecraft Server: a building-focused, low-moderation server where mutual respect is expected.
 
-**Important Notes**
-- The Prism Launcher Instance is the main supported (and recommended) version
-- Prism Launcher instance is fully configured to have no issues
-- For those not using Prism Launcher, a minimum-viable tutorial and information will be given
-- Provide Easier onboarding and community for LONGTMC
-- There are three Prism Launcher Instances; Recommended, Required, and Plus
+**Current version:** LTMC v1.1 Christmas Update · Minecraft 1.21.11 · Fabric
 
-**Goals of this update**
-- Improve functionality and Aesthetics of the server
-- Provide a fully configured option of the "Ideal LONGTMC experience"
-- Encourage Building, fun interactions, and more server activity
-- Allow for versatility in the way players want to configure their game
+## Start here
 
-**Overhaul of The LONGTMC Server Philosophy**
-- This is a building focused server
-- Low moderation, mutual respect is expected
-- Encouraging Creativity and world building
+1. **[Install the game](docs/installation.md)** with Prism Launcher
+2. **[Pick a profile](docs/profiles/README.md)** that suits your PC, from True Bare Bones to Michaels Potato
+3. Join the server and **accept the resource packs** when asked. They're required.
 
+## Documentation
 
-**PRISM LAUNCHER INSTANCES LOCATED [HERE](https://drive.google.com/drive/u/1/folders/1y3Hzc-H0PY8h3ZtqFNKAY0JksIG0tZQY)**
+| Page | What's in it |
+|---|---|
+| [Installation](docs/installation.md) | Setting up Prism Launcher and importing a profile |
+| [Profiles](docs/profiles/README.md) | The four Prism profiles and every mod in each one |
+| [Mods](docs/mods.md) | Every mod, and which profiles and the server have it |
+| [Resource packs](docs/resource-packs.md) | The packs the server sends, and the packs in each profile |
+| [Datapacks](docs/datapacks.md) | Every datapack on the server and what it does |
+| [Changelogs](docs/changelogs/README.md) | What changed in each update |
 
-**For non-prism users; Mod files, Config files, and Resource pack files
-- A tutorial will come later
-- Use respackopts to setup resource packs correctly
+## Downloads
 
-**Main Server Google Drive [HERE](https://drive.google.com/drive/u/1/folders/1Uh13qeGysqgIY0P4rdZRl3x9IRe0vvQ9)**
-
-**NEW MEMBER FORM [HERE](https://forms.gle/McCFPhnCBr2bqTdq7)**
-
-# Community and Major Server Changes
-![[Server.png]]
-**Community Updates**
-- New Member Additions
-- New member application form
-- Rules Updated and refine
-
-**Documentation Update**
-- GitHub Repository for all server documentation
-- Updated Google Drive for the server files
-- Updated Mods/Resource Packs Spreadsheet
-- Added tutorials for installation
-
-**Discord Overhauls**
-- Revamped Discord server layout
-- Informational Channel Update
-- New Roles for Member Onboarding
-- Added Suggestions Channel
-- Added a Screenshots channel
-- Added a tutorials channel
-- Added a troubleshooting channel
-- Added MOTD ideas channel
-
-**Main Server Updates**
-- Version Updated to 1.21.11
-- Updated World Spawn
-- Updated MOTD to "Lithium Mining Reborn!" 
-
-
-# Sound Overhaul
-![[Sounds.png]]
-**Sounds**
-- Adds new sounds
-- Improves Menu Sounds
-- Sound Physics has been added for immersive Echo
-- Decreased volumes of usually annoying SFX 
-- Rain has more immersive sounds
-
-**Music**
-- Music pack of exclusively pre Caves and Cliffs music is on the server
-- Creative exclusive & unused C418 tracks now play
-- Music mode has been changed to frequent
-- Music Toast now appears in pause menu
-
-**Voice Chat**
-- Voice chat has been configured with keybinds
-- Voice chat interacts with skulk 
-- Voice chat interacts with Sound Physics
-
-
-# New Features and Additions
-![[Features.png]]
-**Mounts of Mayhem Refresher**
-- Check the Changelog on the [Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_1.21.11)
-
-**Client-Side UI/UX Functionality Overhaul**
-- Added new Inventory interactions with the mouse for smoother experience
-- Client Sort for easier inventory management
-- Consolidated Sodium Menu for easier use
-- Mod Menu for easy configuration
-- Easy Shulker Boxes to see what's inside shulker boxes easier
-
-**Backend Server Functionality**
-- Automatic Backups (using JustEnoughBackups & SyncThing)
-- Optimization Improvements 
-- Automatic Startup when server crashes
-- Server PC is able to be booted over the network
-- Telemetry has been disabled
-- Chat reporting is also disabled
-
-**Instant Feedback Mod**
-- Implements many community feedback ideas
-- Focus on Chase the Skies & Pale Garden features
-- Full Changelog [HERE](https://modrinth.com/mod/instant-feedback)
-
-**New Features!**
-- You can now Hurl your mace like a trident
-
-- Added Dap Ur Homies mod for player interactions
-![[1e7feae8a88a5220c1d35dd024df1310fad635ab.png]]
-
-- Photo Mode similar to Console edition photo mode
-![[2026-06-16_21.18.55.png]]
-![[2026-06-16_19.30.17.png]]
-
-- Elytra Trims are now available
-- Swords now hit through tall grass
-- Colored Item Frames
-- Custom Paintings
-- Torch Flowers now glow
-- Many QOL Horse Improvements
-- Nautilus & Happy Ghast can be called with copper horns
-- ItemsDisplayed for valuable items
-- Litematica built in
-- Pick Up Notifier tells you what items you are picking up
-- Book GUI is more functional
-- Zoom mod has been added
-- All Item stats are now being tracked
-
-**Datapacks**
-- Anti Enderman & Ghast Griefing
-- Player & Mob heads drop
-- Mini-blocks in stonecutter
-- Wandering traders sell mini-blocks
-- AFK player show on TAB menu
-- Ender Dragon Drops elytra now
-- Creepers have a 50% chance to explode into confetti and not grief 
-- Right-Click Enchantment table with an Empty bottle to bottle levels
-- Armor stand statues, use `/trigger as_help`
-- Shulkers Drop double shells
-- Husks Drop Sand
-- Paintings can be selected inside a stonecutter
-- All blocks now have a most effective tool
-- All recipes are automatically unlocked
-
-**Chunk Generation and Resets**
-- Classic Farlands mod adds the OG Farlands from older versions of Minecraft (At 12.5 Million blocks out)
-- Unused and low playtime chunks are reset in order to make room for modern generation
-- This will become an aspect of every new update
-- Don't worry nothing of any importance will be reset (only in the overworld)
-
-
-# Aesthetics and Looks
-![[looks.png]]
-NOTE: To get the vast majority of these benefits, the Prism Launcher instance is required!
-
-**Animation Overhaul**
-- 1st and 3rd person animations for the player have been completely redone
-- Entity Models and Animations have also been improved
-- Custom Animation for in cold biomes
-- Elytra Twirling
-
-![[Elytra Twirl.gif]]
-
-![[PlayerAnimations.gif]]
-
-![[HMIanims.gif]]
-
-
-**3D Models**
-- Blocks such as Ladders & Rails have been updated with 3D models
-- Many items now have 3D models in the player hand
-- Most 3D items are compatible with Hold My Items
-
-**Particle effects**
-- Added Visuality
-- Added Subtle Effects
-- Added Convenient Effect
-
-**Built In Shaders**
-- Complementary Shaders are included
-- Simply press K to toggle
-
-**UI/UX**
-- GUI has been updated to have more character with Recolorful containers
-- Other UI has been put into dark mode
-- Minor GUI Tweaks to create a better experience
-- Main Video Settings has been overhauled
-- Resource Pack Menu Redone
-- Stats Screen Improvement
-- Better Achievement Screen
-
-**Tools & Weapons Overhaul**
-- Makes tool and weapon textures more unique between tiers
-- Ukia's Tools & Weapons:
-![[d66053b48f31732ebe4bf2fcaca8db243b3ca816.png]]
-
-**Mob Variations and Design Refresh**
-- AL's revamped mobs series
-- Many new, biome specific variations
-- Passive and Harmful mobs
-
-**Vanilla Tweaks**
-- HD Shield Banner Patterns
-- Colorful Enchant Particles
-- Iron golem red flowers
-- Animated campfire icons
-- Twinkling Stars
-- HD End Flash
-- Variated Bookshelves
-- Variated Jack O' Lanterns
-- Bushes offset
-- Peace N' Quiet
-- Unique Painting Textures
-- Different Stems
-- Age 25 Kelp
-- Music Disc Redstone level preview
-- Brewing Guide
-- Note block Visuals
-- Spinning skull painting
-- Soyjak vault
-- Misc. Fixes
-
-
-**MISC Resource Packs**
-- Enchant Icons added
-- Improved Nautilus Armor
-- Scaffolding is now more visible
-- Lantern Models improved
-
-
-# Future Planning and Goals
-![[Future.png]]
-**Future Plans (Lithium Mining Reborn V2)
-- Custom Music discs are making a comeback!
-- Dynamic MOTD Swapping
-- Discord Bot integration
-- Prism Launcher instance for shaders!
-- Custom Rotating Splash Text
-- Overhaul Hall of Members Channel
-
-# Took Long Enough
+- **Prism profiles:** on the [Releases page](https://github.com/mage-matrix/LONGTMC/releases)
+- **Server resource packs:** the [`christmas-update` release](https://github.com/mage-matrix/LONGTMC/releases/tag/christmas-update). The server downloads these for you; you don't need to install them.
